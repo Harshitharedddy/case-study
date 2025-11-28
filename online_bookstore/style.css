@@ -1,0 +1,166 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY – warm paper background */
+body {
+    background-color: #f7f3e9;
+    background-image: url('');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: "Inter", Arial, sans-serif;
+    color: #3b2f2f;
+}
+
+/* ============= TOPBAR ============= */
+.topbar {
+    background: #8b5e34; /* warm brown */
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.20);
+}
+
+.topbar .brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fffedb;
+    letter-spacing: 1px;
+}
+
+.topnav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #fffedb;
+    font-weight: 600;
+}
+
+.topnav a:hover {
+    color: #ffd48a;
+}
+
+/* ============= LAYOUT ============= */
+.layout {
+    display: flex;
+    padding: 24px;
+    gap: 24px;
+}
+
+/* ============= SIDEBAR ============= */
+.leftmenu {
+    width: 140px;
+    background: #faefda; /* paper tone */
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #d7c7b5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.leftmenu ul {
+    list-style: none;
+}
+
+.leftmenu li {
+    margin: 14px 0;
+}
+
+.leftmenu a {
+    color: #5a4632;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.leftmenu a:hover {
+    color: #8b5e34;
+}
+
+/* ============= CONTENT ============= */
+.content {
+    flex: 1;
+    background: #fffdf6;
+    padding: 26px;
+    border-radius: 14px;
+    border: 1px solid #e0d4c3;
+    min-height: 520px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+}
+
+/* ============= CARDS ============= */
+.card {
+    background: #fff7eb;
+    border: 1px solid #e7d5c1;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    margin-bottom: 20px;
+}
+
+/* ============= BUTTONS ============= */
+.btn {
+    display: inline-block;
+    background: #8a613a;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #6f4524;
+}
+
+.btn.secondary {
+    background: #c7a27c;
+}
+
+.btn.secondary:hover {
+    background: #8b5e34;
+}
+
+/* ============= FORMS ============= */
+input[type=text],
+input[type=password],
+input[type=email],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d7c7b5;
+    border-radius: 6px;
+    margin-top: 6px;
+    background: #fff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #916439;
+    outline: none;
+    box-shadow: 0 0 4px rgba(139,94,52,0.4);
+}
+
+/* ============= TABLES ============= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #e6d7c8;
+}
+
+th {
+    background: #f5e8d5;
+    font-weight: 700;
+}
